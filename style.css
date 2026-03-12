@@ -1,0 +1,45 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+#counter {
+    font-size: 4rem;
+    width: 150px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: red; /* начальное значение 0 */
+    color: #000;
+}
+
+.buttons button {
+    margin: 10px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background: radial-gradient(circle, #f6d365, #fda085);
+    transition: 0.3s;
+}
+
+.buttons button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #333;
+}
